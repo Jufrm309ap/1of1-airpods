@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Premium Wireless Earbuds – Affordable Alternative</title>
+  <style>
+    body { font-family: Arial, sans-serif; line-height: 1.5; margin: 0; padding: 0; }
+    .hero { background: #f8f9fa; padding: 40px 20px; text-align: center; }
+    .hero h1 { font-size: 2.4rem; margin: 0.5rem 0; }
+    .hero p { font-size: 1.2rem; color: #555; }
+    .btn { background: #007bff; color: white; padding: 12px 24px; text-decoration: none; font-size: 1.1rem; border-radius: 6px; }
+    .product { display: flex; flex-wrap: wrap; justify-content: center; margin: 40px 20px; }
+    .product img { width: 100%; max-width: 350px; border-radius: 8px; }
+    .info { max-width: 600px; padding: 0 20px; }
+    .info h2 { font-size: 1.8rem; margin: 1rem 0; }
+    .info p { margin: 0.8rem 0; color: #333; }
+    .buy { text-align: center; margin: 30px 0; }
+  </style>
+</head>
+<body>
+
+  <section class="hero">
+    <h1>Premium Wireless Earbuds</h1>
+    <p>Top-quality earbuds with long battery life, strong Bluetooth, and sleek design—great value!</p>
+    <a class="btn" href="#buy">Buy Now</a>
+  </section>
+
+  <section class="product">
+    <img src="https://via.placeholder.com/350" alt="Wireless Earbuds">
+    <div class="info">
+      <h2>Product Features</h2>
+      <ul>
+        <li>High-quality Bluetooth audio</li>
+        <li>Comfortable and lightweight</li>
+        <li>Multi-hour battery life</li>
+        <li>Compact charging case included</li>
+      </ul>
+      <p>Use code <strong>SHARECODE</strong> at checkout on DHgate to get an *extra $3 off* new buyers.</p>
+      <p>⚠️ Note: These are *not official Apple AirPods*. They are premium wireless earbuds with similar design and performance for a fraction of the cost.</p>
+    </div>
+  </section>
+
+  <section class="buy" id="buy">
+    <a class="btn" href="https://sale.dhgate.com/LtvSsl17" target="_blank">Get the Deal on DHgate</a>
+  </section>
+
+</body>
+</html>
